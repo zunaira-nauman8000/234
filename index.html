@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CRAFTIFY - Handmade With Love</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fffaf6;
+            color: #392d30;
+        }
+
+        /* Announcement Bar */
+
+        .top-bar {
+            background-color: #903b5a;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 18px;
+            letter-spacing: 2px;
+        }
+
+        /* Navigation */
+
+        header {
+            background-color: #fffaf6;
+            text-align: center;
+            padding: 30px 10px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.04);
+        }
+
+        .logo {
+            font-family: Georgia, serif;
+            color: #84334f;
+            font-size: 48px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #392d30;
+            font-size: 19px;
+            font-weight: bold;
+            margin: 0 12px;
+        }
+
+        nav a:hover {
+            color: #b45d7c;
+        }
+
+        /* Hero Section */
+
+        .hero {
+            min-height: 700px;
+            background:
+            linear-gradient(rgba(92, 29, 52, 0.25),
+            rgba(92, 29, 52, 0.25)),
+            url("background.jpg");
+
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+            color: white;
+            text-align: center;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            padding: 80px 25px;
+        }
+
+        .hero-small {
+            font-size: 21px;
+            letter-spacing: 5px;
+            font-weight: bold;
+            margin-bottom: 35px;
+            color: #f8dce5;
+        }
+
+        .hero h1 {
+            font-family: Georgia, serif;
+            font-size: 65px;
+            line-height: 1.25;
+            margin-bottom: 35px;
+        }
+
+        .hero h1 span {
+            font-style: italic;
+        }
+
+        .hero p {
+            font-size: 22px;
+            line-height: 1.8;
+            max-width: 850px;
+            margin-bottom: 45px;
+        }
+
+        /* Buttons */
+
+        .btn {
+            display: inline-block;
+            text-decoration: none;
+            padding: 20px 55px;
+            border-radius: 50px;
+            font-size: 20px;
+            font-weight: bold;
+            margin: 10px;
+            transition: 0.3s;
+        }
+
+        .btn-primary {
+            background-color: #963c5e;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: #b75d7d;
+        }
+
+        .btn-outline {
+            border: 3px solid white;
+            color: white;
+        }
+
+        .btn-outline:hover {
+            background-color: white;
+            color: #84334f;
+        }
+
+        /* Categories Section */
+
+        .categories {
+            padding: 100px 30px;
+            text-align: center;
+            background-color: #fffaf6;
+        }
+
+        .section-title {
+            font-family: Georgia, serif;
+            color: #84334f;
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .section-subtitle {
+            font-size: 22px;
+            line-height: 1.6;
+            margin-bottom: 75px;
+        }
+
+        .category-container {
+            max-width: 1100px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 55px;
+        }
+
+        .category-card {
+            background-color: white;
+            padding: 65px 30px;
+            border-radius: 45px;
+            box-shadow: 0 10px 35px rgba(150, 60, 94, 0.07);
+            transition: 0.3s;
+        }
+
+        .category-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .category-icon {
+            width: 150px;
+            height: 150px;
+            background-color: #fbe9ed;
+            border-radius: 50%;
+            margin: 0 auto 35px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 65px;
+        }
+
+        .category-card h3 {
+            font-family: Georgia, serif;
+            color: #84334f;
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .category-card p {
+            font-size: 23px;
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+
+        .shop-link {
+            color: #b46a86;
+            text-decoration: none;
+            font-size: 21px;
+            font-weight: bold;
+        }
+
+        .shop-link:hover {
+            color: #84334f;
+        }
+
+        /* Features Section */
+
+        .features {
+            background-color: #fbe9ed;
+            padding: 70px 20px;
+            text-align: center;
+        }
+
+        .feature {
+            margin-bottom: 45px;
+        }
+
+        .feature:last-child {
+            margin-bottom: 0;
+        }
+
+        .feature h3 {
+            color: #84334f;
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .feature p {
+            font-size: 23px;
+        }
+
+        /* About Section */
+
+        .about {
+            background-color: #fffaf6;
+            padding: 110px 30px;
+            text-align: center;
+        }
+
+        .about h2 {
+            font-family: Georgia, serif;
+            font-size: 48px;
+            color: #84334f;
+            margin-bottom: 40px;
+        }
+
+        .about p {
+            max-width: 850px;
+            margin: auto;
+            font-size: 23px;
+            line-height: 1.8;
+        }
+
+        /* Footer */
+
+        footer {
+            background-color: #903b5a;
+            color: white;
+            text-align: center;
+            padding: 35px 15px;
+            font-size: 20px;
+            line-height: 1.8;
+        }
+
+        /* Mobile Responsive */
+
+        @media (max-width: 600px) {
+
+            .top-bar {
+                font-size: 13px;
+                letter-spacing: 1px;
+            }
+
+            header {
+                padding: 25px 5px;
+            }
+
+            .logo {
+                font-size: 36px;
+            }
+
+            nav a {
+                font-size: 14px;
+                margin: 0 5px;
+            }
+
+            .hero {
+                min-height: 700px;
+                padding: 65px 20px;
+            }
+
+            .hero-small {
+                font-size: 15px;
+                letter-spacing: 3px;
+            }
+
+            .hero h1 {
+                font-size: 42px;
+            }
+
+            .hero p {
+                font-size: 17px;
+                line-height: 1.7;
+            }
+
+            .btn {
+                font-size: 17px;
+                padding: 17px 35px;
+            }
+
+            .section-title {
+                font-size: 35px;
+            }
+
+            .section-subtitle {
+                font-size: 18px;
+            }
+
+            .category-card {
+                padding: 50px 20px;
+            }
+
+            .category-card h3 {
+                font-size: 34px;
+            }
+
+            .category-card p {
+                font-size: 19px;
+            }
+
+            .category-icon {
+                width: 130px;
+                height: 130px;
+                font-size: 55px;
+            }
+
+            .feature h3 {
+                font-size: 25px;
+            }
+
+            .feature p {
+                font-size: 19px;
+            }
+
+            .about h2 {
+                font-size: 35px;
+            }
+
+            .about p {
+                font-size: 19px;
+            }
+
+            footer {
+                font-size: 16px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Announcement Bar -->
+
+    <div class="top-bar">
+        ❀ Handmade with love, one piece at a time ❀
+    </div>
+
+    <!-- Header -->
+
+    <header>
+
+        <div class="logo">
+            CRAFTIFY.
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="p.html">Shop</a>
+            <a href="#categories">Categories</a>
+           <a href="about.html">About Us</a>
+           <a href="contact.html">Contact Us</a>
+        </nav>
+
+    </header>
+
+    <!-- Hero Section -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-small">
+            CRAFTED BY HAND
+        </div>
+
+        <h1>
+            The Beauty of<br>
+            <span>Handmade</span>
+        </h1>
+
+        <p>
+            Discover the beauty of creativity and
+            handmade art. Every piece is carefully
+            made with love, passion, and attention to
+            detail. Explore unique handmade creations
+            made especially for you.
+        </p>
+
+        <div>
+            <a href="#shop" class="btn btn-primary">
+                Shop Now
+            </a>
+        </div>
+
+        <div>
+            <a href="#categories" class="btn btn-outline">
+                View Categories
+            </a>
+        </div>
+
+    </section>
+
+    <!-- Categories Section -->
+
+    <section class="categories" id="categories">
+
+        <h2 class="section-title">
+            Explore Our Categories
+        </h2>
+
+        <p class="section-subtitle">
+            Discover creativity in every handmade<br>
+            collection.
+        </p>
+
+        <div class="category-container" id="shop">
+
+            <!-- Crochet -->
+
+            <div class="category-card">
+
+                <div class="category-icon">
+                    🧶
+                </div>
+
+                <h3 id="crochet">Crochet</h3>
+
+                <p>
+                    Soft, cosy pieces stitched loop by loop.
+                </p>
+
+                <a href="p.html#crochet" class="shop-link">
+                    Shop Crochet →
+                </a>
+
+            </div>
+
+            <!-- Jewellery -->
+
+            <div class="category-card">
+
+                <div class="category-icon">
+                    📿
+                </div>
+
+                <h3 id="jewellery">Jewellery</h3>
+
+                <p>
+                    Delicate designs to make you shine.
+                </p>
+
+                <a href="p.html#jewellery" class="shop-link">
+                    Shop Jewellery →
+                </a>
+
+            </div>
+
+            <!-- Embroidery -->
+
+            <div class="category-card">
+
+                <div class="category-icon">
+                    🪡
+                </div>
+
+                <h3 id="embroidery">Embroidery</h3>
+
+                <p>
+                    Beautiful stories told in thread.
+                </p>
+
+                <a href="p.html#embroidery" class="shop-link">
+                    Shop Embroidery →
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Features Section -->
+
+    <section class="features">
+
+        <div class="feature">
+
+            <h3>✋ Handmade</h3>
+
+            <p>Crafted with care</p>
+
+        </div>
+
+        <div class="feature">
+
+            <h3>✨ Unique</h3>
+
+            <p>Creative designs</p>
+
+        </div>
+
+        <div class="feature">
+
+            <h3>💝 Giftable</h3>
+
+            <p>Made to be treasured</p>
+
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+
+    <section class="about" id="about">
+
+        <h2>About CRAFTIFY</h2>
+
+        <p>
+            CRAFTIFY is a handmade crafts store
+            created to celebrate creativity and the
+            beauty of handmade products. We
+            believe every handmade creation tells a
+            special story. Our goal is to bring
+            beautiful, unique, and creative
+            handmade items to everyone.
+        </p>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>CRAFTIFY. | Handmade with Love.</p>
+
+        <p>
+            © 2026 CRAFTIFY. All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>

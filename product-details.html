@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Details | CRAFTIFY</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#fff8fa;color:#543b45;line-height:1.6}
+header{background:#fff;padding:20px 7%;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.logo{font: bold 29px Georgia,serif;letter-spacing:2px;color:#84334f}
+nav a{color:#543b45;text-decoration:none;margin-left:22px}
+nav a:hover{color:#d95787}
+.banner{text-align:center;padding:38px 15px;background:#fbe3eb}
+.banner h1{font: bold 42px Georgia,serif;color:#84334f}
+.banner p{margin-top:5px}
+.wrap{max-width:1120px;margin:35px auto;padding:0 20px}
+.intro,.product-detail{background:#fff;border:1px solid #f2d4df;border-radius:16px;padding:28px;box-shadow:0 4px 16px rgba(90,40,60,.06)}
+.intro{text-align:center}
+.intro h2{font:30px Georgia,serif;color:#84334f;margin-bottom:8px}
+.product-detail{display:none;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start;scroll-margin-top:20px}
+.product-detail:target{display:grid}
+.product-detail img{width:100%;max-height:470px;object-fit:contain;background:#fff7fa;border-radius:12px}
+.tag{display:inline-block;background:#fbe3eb;color:#84334f;padding:5px 13px;border-radius:20px;font-size:14px;margin-bottom:10px}
+h2.product-name{font: bold 34px Georgia,serif;color:#84334f;line-height:1.2;margin-bottom:10px}
+.price{font-size:27px;font-weight:bold;color:#8e3c5d;margin:12px 0}
+.description{margin:12px 0 20px}
+.info-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:18px 0}
+.info{background:#fff4f7;padding:13px;border-radius:9px}
+.info strong{display:block;color:#84334f;margin-bottom:3px}
+.note{font-size:14px;color:#775d67;margin:12px 0}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.button{display:inline-block;background:#8e3c5d;color:white;text-decoration:none;padding:11px 20px;border-radius:8px}
+.button.secondary{background:#d95787}
+.back{display:inline-block;color:#84334f;margin-top:22px}
+.footer{background:#8e3c5d;color:#fff;text-align:center;padding:24px;margin-top:45px}
+@media(max-width:700px){header{flex-direction:column;gap:12px}nav a{margin:6px;display:inline-block}.product-detail:target{grid-template-columns:1fr}.banner h1{font-size:34px}.product-detail{padding:18px}h2.product-name{font-size:29px}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">CRAFTIFY.</div>
+<nav>
+<a href="index.html#home">Home</a>
+<a href="p.html#crochet">Shop</a>
+<a href="about.html">About Us</a>
+<a href="contact.html">Contact Us</a>
+</nav>
+</header>
+<section class="banner">
+<h1>Product Details</h1>
+<p>Handmade with love ♡</p>
+</section>
+<main class="wrap">
+<div class="intro" id="choose-product">
+<h2>Welcome to CRAFTIFY</h2>
+<p>Choose a product from our <a href="p.html">Shop page</a> to view its details here.</p>
+<p>Each product opens this same page and jumps to its own information.</p>
+</div>
+
+<section class="product-detail" id="starbag">
+<div>
+<img src="crochetbag.jpg" alt="Crochet Star Bag">
+</div>
+<div>
+<span class="tag">Crochet Collection</span>
+<h2 class="product-name">Crochet Star Bag</h2>
+<p class="price">Rs. 1,100</p>
+<p class="description">A handmade star-shaped crochet bag with a charming decorative design. A lovely accessory for everyday outings or gifting.</p>
+<div class="info-grid">
+<div class="info"><strong>Product type</strong>Crochet Collection</div>
+<div class="info"><strong>Price</strong>Rs. 1,100</div>
+<div class="info"><strong>Material</strong>Please confirm with the seller</div>
+<div class="info"><strong>Size / dimensions</strong>Please confirm with the seller</div>
+<div class="info"><strong>Available colours</strong>Please confirm with the seller</div>
+<div class="info"><strong>Availability</strong>Please contact us to confirm</div>
+</div>
+<p class="note"><strong>Care and customisation:</strong> Care instructions, exact measurements, colour options and custom-order availability may vary. Please contact CRAFTIFY before ordering to confirm these details.</p>
+<div class="actions">
+<a class="button" href="contact.html">Enquire / Order</a>
+<a class="button secondary" href="p.html">Continue Shopping</a>
+</div>
+<a class="back" href="p.html">← Back to all products</a>
+</div>
+</section>
+
+<section class="product-detail" id="gloves">
+<div>
+<img src="gloves.jpg" alt="Crochet Gloves">
+</div>
+<div>
+<span class="tag">Crochet Collection</span>
+<h2 class="product-name">Crochet Gloves</h2>
+<p class="price">Rs. 900</p>
+<p class="description">Handmade crochet gloves designed to add a cozy, crafted touch to your outfit.</p>
+<div class="info-grid">
+<div class="info"><strong>Product type</strong>Crochet Collection</div>
+<div class="info"><strong>Price</strong>Rs. 900</div>
+<div class="info"><strong>Material</strong>Please confirm with the seller</div>
+<div class="info"><strong>Size / dimensions</strong>Please confirm with the seller</div>
+<div class="info"><strong>Available colours</strong>Please confirm with the seller</div>
+<div class="info"><strong>Availability</strong>Please contact us to confirm</div>
+</div>
+<p class="note"><strong>Care and customisation:</strong> Care instructions, exact measurements, colour options and custom-order availability may vary. Please contact CRAFTIFY before ordering to confirm these details.</p>
+<div class="actions">
+<a class="button" href="contact.html">Enquire / Order</a>
+<a class="button secondary" href="p.html">Continue Shopping</a>
+</div>
+<a class="back" href="p.html">← Back to all products</a>
+</div>
+</section>
+
+<section class="product-detail" id="flowers">
+<div>
+<img src="crochetflowerboquet.jpg" alt="Crochet Flower Bouquet">
+</div>
+<div>
+<span class="tag">Crochet Collection</span>
+<h2 class="product-name">Crochet Flower Bouquet</h2>
+<p class="price">Rs. 1,300</p>
+<p class="description">A decorative crochet flower bouquet that makes a thoughtful keepsake or gift.</p>
+<div class="info-grid">
+<div class="info"><strong>Product type</strong>Crochet Collection</div>
+<div class="info"><strong>Price</strong>Rs. 1,300</div>
+<div class="info"><strong>Material</strong>Please confirm with the seller</div>
+<div class="info"><strong>Size / dimensions</strong>Please confirm with the seller</div>
+<div class="info"><strong>Available colours</strong>Please confirm with the seller</div>
+<div class="info"><strong>Availability</strong>Please contact us to confirm</div>
+</div>
+<p class="note"><strong>Care and customisation:</strong> Care instructions, exact measurements, colour options and custom-order availability may vary. Please contact CRAFTIFY before ordering to confirm these details.</p>
+<div class="actions">
+<a class="button" href="contact.html">Enquire / Order</a>
+<a class="button secondary" href="p.html">Continue Shopping</a>
+</div>
+<a class="back" href="p.html">← Back to all products</a>
+</div>
+</section>
+
+<section class="product-detail" id="keychains">
+<div>
+<img src="crochetkeychains.jpg" alt="Crochet Keychains">
+</div>
+<div>
+<span class="tag">Crochet Collection</span>
+<h2 class="product-name">Crochet Keychains</h2>
+<p class="price">Rs. 500</p>
+<p class="description">Small handmade crochet keychains, suitable for decorating keys or bags.</p>
+<div class="info-grid">
+<div class="info"><strong>Product type</strong>Crochet Collection</div>
+<div class="info"><strong>Price</strong>Rs. 500</div>
+<div class="info"><strong>Material</strong>Please confirm with the seller</div>
+<div class="info"><strong>Size / dimensions</strong>Please confirm with the seller</div>
+<div class="info"><strong>Available colours</strong>Please confirm with the seller</div>
+<div class="info"><strong>Availability</strong>Please contact us to confirm</div>
+</div>
+<p class="note"><strong>Care and customisation:</strong> Care instructions, exact measurements, colour options and custom-order availability may vary. Please contact CRAFTIFY before ordering to confirm these details.</p>
+<div class="actions">
+<a class="button" href="contact.html">Enquire / Order</a>
+<a class="button secondary" href="p.html">Continue Shopping</a>
+</div>
+<a class="back" href="p.html">← Back to all products</a>
+</div>
+</section>
+
+<section class="product-detail" id="sweater">
+<div>
+<img src="crochetsweater.jpg" alt="Crochet Sweater">
+</div>
+<div>
+<span class="tag">Crochet Collection</span>
+<h2 class="product-name">Crochet Sweater</h2>
+<p class="price">Rs. 1,500</p>
+<p class="description">A handmade crochet sweater with a distinctive crafted look.</p>
+<div class="info-grid">
+<div class="info"><strong>Product type</strong>Crochet Collection</div>
+<div class="info"><strong>Price</strong>Rs. 1,500</div>
+<div class="info"><strong>Material</strong>Please confirm with the seller</div>
+<div class="info"><strong>Size / dimensions</strong>Please confirm with the seller</div>
+<div class="info"><strong>Available colours</strong>Please confirm with the seller</div>
+<div class="info"><strong>Availability</strong>Please contact us to confirm</div>
+</div>
+<p class="note"><strong>Care and customisation:</strong> Care instructions, exact measurements, colour options and custom-order availability may vary. Please contact CRAFTIFY before ordering to confirm these details.</p>
+<div class="actions">
+<a class="button" href="contact.html">Enquire / Order</a>
+<a class="button secondary" href="p.html">Continue Shopping</a>
+</div>
+<a class="back" href="p.html">← Back to all products</a>
+</div>
+</section>
+
+<section class="product-detail" id="teddybear">
+<div>
+<img src="crochetteddybear.jpg" alt="Crochet Teddy Bear">
+</div>
+<div>
+<span class="tag">Crochet Collection</span>
+<h2 class="product-name">Crochet Teddy Bear</h2>
+<p class="price">Rs. 800</p>
+<p class="description">A cute handmade crochet teddy bear, suitable for display or gifting.</p>
+<div class="info-grid">
+<div class="info"><strong>Product type</strong>Crochet Collection</div>
+<div class="info"><strong>Price</strong>Rs. 800</div>
+<div class="info"><strong>Material</strong>Please confirm with the seller</div>
+<div class="info"><strong>Size / dimensions</strong>Please confirm with the seller</div>
+<div class="info"><strong>Available colours</strong>Please confirm with the seller</div>
+<div class="info"><strong>Availability</strong>Please contact us to confirm</div>
+</div>
+<p class="note"><strong>Care and customisation:</strong> Care instructions, exact measurements, colour options and custom-order availability may vary. Please contact CRAFTIFY before ordering to confirm these details.</p>
+<div class="actions">
+<a class="button" href="contact.html">Enquire / Order</a>
+<a class="button secondary" href="p.html">Continue Shopping</a>
+</div>
+<a class="back" href="p.html">← Back to all products</a>
+</div>
+</section>
+
+<section class="product-detail" id="butterflysweater">
+<div>
+<img src="butterflysweater.jpg" alt="Crochet Butterfly Sweater">
+</div>
+<div>
+<span class="tag">Crochet Collection</span>
+<h2 class="product-name">Crochet Butterfly Sweater</h2>
+<p class="price">Rs. 1,600</p>
+<p class="description">A crochet sweater featuring a butterfly-inspired design.</p>
+<div class="info-grid">
+<div class="info"><strong>Product type</strong>Crochet Collection</div>
+<div class="info"><strong>Price</strong>Rs. 1,600</div>
+<div class="info"><strong>Material</strong>Please confirm with the seller</div>
+<div class="info"><strong>Size / dimensions</strong>Please confirm with the seller</div>
+<div class="info"><strong>Available colours</strong>Please confirm with the seller</div>
+<div class="info"><strong>Availability</strong>Please contact us to confirm</div>
+</div>
+<p class="note"><strong>Care and customisation:</strong> Care instructions, exact measurements, colour options and custom-order availability may vary. Please contact CRAFTIFY before ordering to confirm these details.</p>
+<div class="actions">
+<a class="button" href="contact.html">Enquire / Order</a>
+<a class="button secondary" href="p.html">Continue Shopping</a>
+</div>
+<a class="back" href="p.html">← Back to all products</a>
+</div>
+</section>
+
+<section class="product-detail" id="crochetbag">
+<div>
+<img src="crochetbagg.jpg" alt="Crochet Bag">
+</div>
+<div>
+<span class="tag">Crochet Collection</span>
+<h2 class="product-name">Crochet Bag</h2>
+<p class="price">Rs. 1,600</p>
+<p class="description">A handmade crochet bag designed to complement casual and everyday outfits.</p>
+<div class="info-grid">
+<div class="info"><strong>Product type</strong>Crochet Collection</div>
+<div class="info"><strong>Price</strong>Rs. 1,600</div>
+<div class="info"><strong>Material</strong>Please confirm with the seller</div>
+<div class="info"><strong>Size / dimensions</strong>Please confirm with the seller</div>
+<div class="info"><strong>Available colours</strong>Please confirm with the seller</div>
+<div class="info"><strong>Availability</strong>Please contact us to confirm</div>
+</div>
+<p class="note"><strong>Care and customisation:</strong> Care instructions, exact measurements, colour options and custom-order availability may vary. Please contact CRAFTIFY before ordering to confirm these details.</p>
+<div class="actions">
+<a class="button" href="contact.html">Enquire / Order</a>
+<a class="button secondary" href="p.html">Continue Shopping</a>
+</div>
+<a class="back" href="p.html">← Back to all products</a>
+</div>
+</section>
+
+<section class="product-detail" id="roomdecor">
+<div>
+<img src="roomdecor.jpg" alt="Crochet Room Decor">
+</div>
+<div>
+<span class="tag">Crochet Collection</span>
+<h2 class="product-name">Crochet Room Decor</h2>
+<p class="price">Rs. 2,000</p>
+<p class="description">Handmade crochet decor to add a warm, personal touch to your room.</p>
+<div class="info-grid">
+<div class="info"><strong>Product type</strong>Crochet Collection</div>
+<div class="info"><strong>Price</strong>Rs. 2,000</div>
+<div class="info"><strong>Material</strong>Please confirm with the seller</div>
+<div class="info"><strong>Size / dimensions</strong>Please confirm with the seller</div>
+<div class="info"><strong>Available colours</strong>Please confirm with the seller</div>
+<div class="info"><strong>Availability</strong>Please contact us to confirm</div>
+</div>
+<p class="note"><strong>Care and customisation:</strong> Care instructions, exact measurements, colour options and custom-order availability may vary. Please contact CRAFTIFY before ordering to confirm these details.</p>
+<div class="actions">
+<a class="button" href="contact.html">Enquire / Order</a>
+<a class="button secondary" href="p.html">Continue Shopping</a>
+</div>
+<a class="back" href="p.html">← Back to all products</a>
+</div>
+</section>
+
+<section class="product-detail" id="bracelet">
+<div>
+<img src="bbracelet.jpg" alt="Beaded Bracelet">
+</div>
+<div>
+<span class="tag">Jewellery Collection</span>
+<h2 class="product-name">Beaded Bracelet</h2>
+<p class="price">Rs. 500</p>
+<p class="description">A beaded bracelet that adds a handcrafted detail to your accessories.</p>
+<div class="info-grid">
+<div class="info"><strong>Product type</strong>Jewellery Collection</div>
+<div class="info"><strong>Price</strong>Rs. 500</div>
+<div class="info"><strong>Material</strong>Please confirm with the seller</div>
+<div class="info"><strong>Size / dimensions</strong>Please confirm with the seller</div>
+<div class="info"><strong>Available colours</strong>Please confirm with the seller</div>
+<div class="info"><strong>Availability</strong>Please contact us to confirm</div>
+</div>
+<p class="note"><strong>Care and customisation:</strong> Care instructions, exact measurements, colour options and custom-order availability may vary. Please contact CRAFTIFY before ordering to confirm these details.</p>
+<div class="actions">
+<a class="button" href="contact.html">Enquire / Order</a>
+<a class="button secondary" href="p.html">Continue Shopping</a>
+</div>
+<a class="back" href="p.html">← Back to all products</a>
+</div>
+</section>
+
+<section class="product-detail" id="butterflyearrings">
+<div>
+<img src="bearings.jpg" alt="Butterfly Earrings">
+</div>
+<div>
+<span class="tag">Jewellery Collection</span>
+<h2 class="product-name">Butterfly Earrings</h2>
+<p class="price">Rs. 700</p>
+<p class="description">Butterfly-inspired earrings for a delicate decorative look.</p>
+<div class="info-grid">
+<div class="info"><strong>Product type</strong>Jewellery Collection</div>
+<div class="info"><strong>Price</strong>Rs. 700</div>
+<div class="info"><strong>Material</strong>Please confirm with the seller</div>
+<div class="info"><strong>Size / dimensions</strong>Please confirm with the seller</div>
+<div class="info"><strong>Available colours</strong>Please confirm with the seller</div>
+<div class="info"><strong>Availability</strong>Please contact us to confirm</div>
+</div>
+<p class="note"><strong>Care and customisation:</strong> Care instructions, exact measurements, colour options and custom-order availability may vary. Please contact CRAFTIFY before ordering to confirm these details.</p>
+<div class="actions">
+<a class="button" href="contact.html">Enquire / Order</a>
+<a class="button secondary" href="p.html">Continue Shopping</a>
+</div>
+<a class="back" href="p.html">← Back to all products</a>
+</div>
+</section>
+
+<section class="product-detail" id="rings">
+<div>
+<img src="rings.jpg" alt="Rings">
+</div>
+<div>
+<span class="tag">Jewellery Collection</span>
+<h2 class="product-name">Rings</h2>
+<p class="price">Rs. 600</p>
+<p class="description">A handmade-style ring selection for adding a small detail to your look.</p>
+<div class="info-grid">
+<div class="info"><strong>Product type</strong>Jewellery Collection</div>
+<div class="info"><strong>Price</strong>Rs. 600</div>
+<div class="info"><strong>Material</strong>Please confirm with the seller</div>
+<div class="info"><strong>Size / dimensions</strong>Please confirm with the seller</div>
+<div class="info"><strong>Available colours</strong>Please confirm with the seller</div>
+<div class="info"><strong>Availability</strong>Please contact us to confirm</div>
+</div>
+<p class="note"><strong>Care and customisation:</strong> Care instructions, exact measurements, colour options and custom-order availability may vary. Please contact CRAFTIFY before ordering to confirm these details.</p>
+<div class="actions">
+<a class="button" href="contact.html">Enquire / Order</a>
+<a class="button secondary" href="p.html">Continue Shopping</a>
+</div>
+<a class="back" href="p.html">← Back to all products</a>
+</div>
+</section>
+
+<section class="product-detail" id="necklace">
+<div>
+<img src="necklace.jpg" alt="Necklace">
+</div>
+<div>
+<span class="tag">Jewellery Collection</span>
+<h2 class="product-name">Necklace</h2>
+<p class="price">Rs. 1,000</p>
+<p class="description">A necklace designed to complete everyday or occasion outfits.</p>
+<div class="info-grid">
+<div class="info"><strong>Product type</strong>Jewellery Collection</div>
+<div class="info"><strong>Price</strong>Rs. 1,000</div>
+<div class="info"><strong>Material</strong>Please confirm with the seller</div>
+<div class="info"><strong>Size / dimensions</strong>Please confirm with the seller</div>
+<div class="info"><strong>Available colours</strong>Please confirm with the seller</div>
+<div class="info"><strong>Availability</strong>Please contact us to confirm</div>
+</div>
+<p class="note"><strong>Care and customisation:</strong> Care instructions, exact measurements, colour options and custom-order availability may vary. Please contact CRAFTIFY before ordering to confirm these details.</p>
+<div class="actions">
+<a class="button" href="contact.html">Enquire / Order</a>
+<a class="button secondary" href="p.html">Continue Shopping</a>
+</div>
+<a class="back" href="p.html">← Back to all products</a>
+</div>
+</section>
+
+<section class="product-detail" id="braceletset">
+<div>
+<img src="bracelets.jpg" alt="Set of Bracelets">
+</div>
+<div>
+<span class="tag">Jewellery Collection</span>
+<h2 class="product-name">Set of Bracelets</h2>
+<p class="price">Rs. 1,500</p>
+<p class="description">A coordinated set of bracelets that can be worn together or separately.</p>
+<div class="info-grid">
+<div class="info"><strong>Product type</strong>Jewellery Collection</div>
+<div class="info"><strong>Price</strong>Rs. 1,500</div>
+<div class="info"><strong>Material</strong>Please confirm with the seller</div>
+<div class="info"><strong>Size / dimensions</strong>Please confirm with the seller</div>
+<div class="info"><strong>Available colours</strong>Please confirm with the seller</div>
+<div class="info"><strong>Availability</strong>Please contact us to confirm</div>
+</div>
+<p class="note"><strong>Care and customisation:</strong> Care instructions, exact measurements, colour options and custom-order availability may vary. Please contact CRAFTIFY before ordering to confirm these details.</p>
+<div class="actions">
+<a class="button" href="contact.html">Enquire / Order</a>
+<a class="button secondary" href="p.html">Continue Shopping</a>
+</div>
+<a class="back" href="p.html">← Back to all products</a>
+</div>
+</section>
+
+<section class="product-detail" id="watch">
+<div>
+<img src="watch.jpg" alt="Beautiful Wrist Watch">
+</div>
+<div>
+<span class="tag">Jewellery Collection</span>
+<h2 class="product-name">Beautiful Wrist Watch</h2>
+<p class="price">Rs. 1,200</p>
+<p class="description">A wrist watch that combines practical timekeeping with an accessory style.</p>
+<div class="info-grid">
+<div class="info"><strong>Product type</strong>Jewellery Collection</div>
+<div class="info"><strong>Price</strong>Rs. 1,200</div>
+<div class="info"><strong>Material</strong>Please confirm with the seller</div>
+<div class="info"><strong>Size / dimensions</strong>Please confirm with the seller</div>
+<div class="info"><strong>Available colours</strong>Please confirm with the seller</div>
+<div class="info"><strong>Availability</strong>Please contact us to confirm</div>
+</div>
+<p class="note"><strong>Care and customisation:</strong> Care instructions, exact measurements, colour options and custom-order availability may vary. Please contact CRAFTIFY before ordering to confirm these details.</p>
+<div class="actions">
+<a class="button" href="contact.html">Enquire / Order</a>
+<a class="button secondary" href="p.html">Continue Shopping</a>
+</div>
+<a class="back" href="p.html">← Back to all products</a>
+</div>
+</section>
+
+<section class="product-detail" id="handbracelet">
+<div>
+<img src="handbracelet.jpg" alt="Hand and Earring Bracelet">
+</div>
+<div>
+<span class="tag">Jewellery Collection</span>
+<h2 class="product-name">Hand and Earring Bracelet</h2>
+<p class="price">Rs. 900</p>
+<p class="description">A coordinated hand and earring bracelet accessory set.</p>
+<div class="info-grid">
+<div class="info"><strong>Product type</strong>Jewellery Collection</div>
+<div class="info"><strong>Price</strong>Rs. 900</div>
+<div class="info"><strong>Material</strong>Please confirm with the seller</div>
+<div class="info"><strong>Size / dimensions</strong>Please confirm with the seller</div>
+<div class="info"><strong>Available colours</strong>Please confirm with the seller</div>
+<div class="info"><strong>Availability</strong>Please contact us to confirm</div>
+</div>
+<p class="note"><strong>Care and customisation:</strong> Care instructions, exact measurements, colour options and custom-order availability may vary. Please contact CRAFTIFY before ordering to confirm these details.</p>
+<div class="actions">
+<a class="button" href="contact.html">Enquire / Order</a>
+<a class="button secondary" href="p.html">Continue Shopping</a>
+</div>
+<a class="back" href="p.html">← Back to all products</a>
+</div>
+</section>
+
+<section class="product-detail" id="necklaceset">
+<div>
+<img src="set.jpg" alt="Necklace and Ring Set">
+</div>
+<div>
+<span class="tag">Jewellery Collection</span>
+<h2 class="product-name">Necklace and Ring Set</h2>
+<p class="price">Rs. 2,000</p>
+<p class="description">A coordinated necklace and ring set for a matching accessory look.</p>
+<div class="info-grid">
+<div class="info"><strong>Product type</strong>Jewellery Collection</div>
+<div class="info"><strong>Price</strong>Rs. 2,000</div>
+<div class="info"><strong>Material</strong>Please confirm with the seller</div>
+<div class="info"><strong>Size / dimensions</strong>Please confirm with the seller</div>
+<div class="info"><strong>Available colours</strong>Please confirm with the seller</div>
+<div class="info"><strong>Availability</strong>Please contact us to confirm</div>
+</div>
+<p class="note"><strong>Care and customisation:</strong> Care instructions, exact measurements, colour options and custom-order availability may vary. Please contact CRAFTIFY before ordering to confirm these details.</p>
+<div class="actions">
+<a class="button" href="contact.html">Enquire / Order</a>
+<a class="button secondary" href="p.html">Continue Shopping</a>
+</div>
+<a class="back" href="p.html">← Back to all products</a>
+</div>
+</section>
+
+<section class="product-detail" id="earringsset">
+<div>
+<img src="soearing.jpg" alt="Set of Earrings">
+</div>
+<div>
+<span class="tag">Jewellery Collection</span>
+<h2 class="product-name">Set of Earrings</h2>
+<p class="price">Rs. 700</p>
+<p class="description">A set of earrings offering different ways to accessorize.</p>
+<div class="info-grid">
+<div class="info"><strong>Product type</strong>Jewellery Collection</div>
+<div class="info"><strong>Price</strong>Rs. 700</div>
+<div class="info"><strong>Material</strong>Please confirm with the seller</div>
+<div class="info"><strong>Size / dimensions</strong>Please confirm with the seller</div>
+<div class="info"><strong>Available colours</strong>Please confirm with the seller</div>
+<div class="info"><strong>Availability</strong>Please contact us to confirm</div>
+</div>
+<p class="note"><strong>Care and customisation:</strong> Care instructions, exact measurements, colour options and custom-order availability may vary. Please contact CRAFTIFY before ordering to confirm these details.</p>
+<div class="actions">
+<a class="button" href="contact.html">Enquire / Order</a>
+<a class="button secondary" href="p.html">Continue Shopping</a>
+</div>
+<a class="back" href="p.html">← Back to all products</a>
+</div>
+</section>
+
+<section class="product-detail" id="cushion">
+<div>
+<img src="cushioncovers.jpg" alt="Cushion Cover">
+</div>
+<div>
+<span class="tag">Embroidery Collection</span>
+<h2 class="product-name">Cushion Cover</h2>
+<p class="price">Rs. 2,000</p>
+<p class="description">An embroidered cushion cover that can add a decorative accent to your home.</p>
+<div class="info-grid">
+<div class="info"><strong>Product type</strong>Embroidery Collection</div>
+<div class="info"><strong>Price</strong>Rs. 2,000</div>
+<div class="info"><strong>Material</strong>Please confirm with the seller</div>
+<div class="info"><strong>Size / dimensions</strong>Please confirm with the seller</div>
+<div class="info"><strong>Available colours</strong>Please confirm with the seller</div>
+<div class="info"><strong>Availability</strong>Please contact us to confirm</div>
+</div>
+<p class="note"><strong>Care and customisation:</strong> Care instructions, exact measurements, colour options and custom-order availability may vary. Please contact CRAFTIFY before ordering to confirm these details.</p>
+<div class="actions">
+<a class="button" href="contact.html">Enquire / Order</a>
+<a class="button secondary" href="p.html">Continue Shopping</a>
+</div>
+<a class="back" href="p.html">← Back to all products</a>
+</div>
+</section>
+
+<section class="product-detail" id="bookmark">
+<div>
+<img src="mark.jpg" alt="Bookmark">
+</div>
+<div>
+<span class="tag">Embroidery Collection</span>
+<h2 class="product-name">Bookmark</h2>
+<p class="price">Rs. 700</p>
+<p class="description">An embroidered bookmark for marking your place in a favourite book.</p>
+<div class="info-grid">
+<div class="info"><strong>Product type</strong>Embroidery Collection</div>
+<div class="info"><strong>Price</strong>Rs. 700</div>
+<div class="info"><strong>Material</strong>Please confirm with the seller</div>
+<div class="info"><strong>Size / dimensions</strong>Please confirm with the seller</div>
+<div class="info"><strong>Available colours</strong>Please confirm with the seller</div>
+<div class="info"><strong>Availability</strong>Please contact us to confirm</div>
+</div>
+<p class="note"><strong>Care and customisation:</strong> Care instructions, exact measurements, colour options and custom-order availability may vary. Please contact CRAFTIFY before ordering to confirm these details.</p>
+<div class="actions">
+<a class="button" href="contact.html">Enquire / Order</a>
+<a class="button secondary" href="p.html">Continue Shopping</a>
+</div>
+<a class="back" href="p.html">← Back to all products</a>
+</div>
+</section>
+
+<section class="product-detail" id="shawl">
+<div>
+<img src="shawls.jpg" alt="Maroon Kashmiri Shawl">
+</div>
+<div>
+<span class="tag">Embroidery Collection</span>
+<h2 class="product-name">Maroon Kashmiri Shawl</h2>
+<p class="price">Rs. 3,000</p>
+<p class="description">A maroon Kashmiri-style shawl with a traditional-inspired look.</p>
+<div class="info-grid">
+<div class="info"><strong>Product type</strong>Embroidery Collection</div>
+<div class="info"><strong>Price</strong>Rs. 3,000</div>
+<div class="info"><strong>Material</strong>Please confirm with the seller</div>
+<div class="info"><strong>Size / dimensions</strong>Please confirm with the seller</div>
+<div class="info"><strong>Available colours</strong>Please confirm with the seller</div>
+<div class="info"><strong>Availability</strong>Please contact us to confirm</div>
+</div>
+<p class="note"><strong>Care and customisation:</strong> Care instructions, exact measurements, colour options and custom-order availability may vary. Please contact CRAFTIFY before ordering to confirm these details.</p>
+<div class="actions">
+<a class="button" href="contact.html">Enquire / Order</a>
+<a class="button secondary" href="p.html">Continue Shopping</a>
+</div>
+<a class="back" href="p.html">← Back to all products</a>
+</div>
+</section>
+
+<section class="product-detail" id="shoes">
+<div>
+<img src="shoes.jpg" alt="Shoes">
+</div>
+<div>
+<span class="tag">Embroidery Collection</span>
+<h2 class="product-name">Shoes</h2>
+<p class="price">Rs. 2,700</p>
+<p class="description">Shoes featuring embroidery details for a distinctive look.</p>
+<div class="info-grid">
+<div class="info"><strong>Product type</strong>Embroidery Collection</div>
+<div class="info"><strong>Price</strong>Rs. 2,700</div>
+<div class="info"><strong>Material</strong>Please confirm with the seller</div>
+<div class="info"><strong>Size / dimensions</strong>Please confirm with the seller</div>
+<div class="info"><strong>Available colours</strong>Please confirm with the seller</div>
+<div class="info"><strong>Availability</strong>Please contact us to confirm</div>
+</div>
+<p class="note"><strong>Care and customisation:</strong> Care instructions, exact measurements, colour options and custom-order availability may vary. Please contact CRAFTIFY before ordering to confirm these details.</p>
+<div class="actions">
+<a class="button" href="contact.html">Enquire / Order</a>
+<a class="button secondary" href="p.html">Continue Shopping</a>
+</div>
+<a class="back" href="p.html">← Back to all products</a>
+</div>
+</section>
+
+<section class="product-detail" id="pant">
+<div>
+<img src="pant.jpg" alt="Embroidery Pant">
+</div>
+<div>
+<span class="tag">Embroidery Collection</span>
+<h2 class="product-name">Embroidery Pant</h2>
+<p class="price">Rs. 3,500</p>
+<p class="description">Pants featuring embroidery details as a decorative feature.</p>
+<div class="info-grid">
+<div class="info"><strong>Product type</strong>Embroidery Collection</div>
+<div class="info"><strong>Price</strong>Rs. 3,500</div>
+<div class="info"><strong>Material</strong>Please confirm with the seller</div>
+<div class="info"><strong>Size / dimensions</strong>Please confirm with the seller</div>
+<div class="info"><strong>Available colours</strong>Please confirm with the seller</div>
+<div class="info"><strong>Availability</strong>Please contact us to confirm</div>
+</div>
+<p class="note"><strong>Care and customisation:</strong> Care instructions, exact measurements, colour options and custom-order availability may vary. Please contact CRAFTIFY before ordering to confirm these details.</p>
+<div class="actions">
+<a class="button" href="contact.html">Enquire / Order</a>
+<a class="button secondary" href="p.html">Continue Shopping</a>
+</div>
+<a class="back" href="p.html">← Back to all products</a>
+</div>
+</section>
+
+<section class="product-detail" id="pouch">
+<div>
+<img src="bag.jpg" alt="Pouch Case">
+</div>
+<div>
+<span class="tag">Embroidery Collection</span>
+<h2 class="product-name">Pouch Case</h2>
+<p class="price">Rs. 1,500</p>
+<p class="description">An embroidered pouch case for keeping small essentials together.</p>
+<div class="info-grid">
+<div class="info"><strong>Product type</strong>Embroidery Collection</div>
+<div class="info"><strong>Price</strong>Rs. 1,500</div>
+<div class="info"><strong>Material</strong>Please confirm with the seller</div>
+<div class="info"><strong>Size / dimensions</strong>Please confirm with the seller</div>
+<div class="info"><strong>Available colours</strong>Please confirm with the seller</div>
+<div class="info"><strong>Availability</strong>Please contact us to confirm</div>
+</div>
+<p class="note"><strong>Care and customisation:</strong> Care instructions, exact measurements, colour options and custom-order availability may vary. Please contact CRAFTIFY before ordering to confirm these details.</p>
+<div class="actions">
+<a class="button" href="contact.html">Enquire / Order</a>
+<a class="button secondary" href="p.html">Continue Shopping</a>
+</div>
+<a class="back" href="p.html">← Back to all products</a>
+</div>
+</section>
+
+<section class="product-detail" id="hanging">
+<div>
+<img src="hanging.jpg" alt="Hanging">
+</div>
+<div>
+<span class="tag">Embroidery Collection</span>
+<h2 class="product-name">Hanging</h2>
+<p class="price">Rs. 1,000</p>
+<p class="description">An embroidered hanging decoration for your home.</p>
+<div class="info-grid">
+<div class="info"><strong>Product type</strong>Embroidery Collection</div>
+<div class="info"><strong>Price</strong>Rs. 1,000</div>
+<div class="info"><strong>Material</strong>Please confirm with the seller</div>
+<div class="info"><strong>Size / dimensions</strong>Please confirm with the seller</div>
+<div class="info"><strong>Available colours</strong>Please confirm with the seller</div>
+<div class="info"><strong>Availability</strong>Please contact us to confirm</div>
+</div>
+<p class="note"><strong>Care and customisation:</strong> Care instructions, exact measurements, colour options and custom-order availability may vary. Please contact CRAFTIFY before ordering to confirm these details.</p>
+<div class="actions">
+<a class="button" href="contact.html">Enquire / Order</a>
+<a class="button secondary" href="p.html">Continue Shopping</a>
+</div>
+<a class="back" href="p.html">← Back to all products</a>
+</div>
+</section>
+
+<section class="product-detail" id="embroiderybag">
+<div>
+<img src="bagg.jpg" alt="Bag">
+</div>
+<div>
+<span class="tag">Embroidery Collection</span>
+<h2 class="product-name">Bag</h2>
+<p class="price">Rs. 1,100</p>
+<p class="description">A bag featuring embroidery details and a handmade character.</p>
+<div class="info-grid">
+<div class="info"><strong>Product type</strong>Embroidery Collection</div>
+<div class="info"><strong>Price</strong>Rs. 1,100</div>
+<div class="info"><strong>Material</strong>Please confirm with the seller</div>
+<div class="info"><strong>Size / dimensions</strong>Please confirm with the seller</div>
+<div class="info"><strong>Available colours</strong>Please confirm with the seller</div>
+<div class="info"><strong>Availability</strong>Please contact us to confirm</div>
+</div>
+<p class="note"><strong>Care and customisation:</strong> Care instructions, exact measurements, colour options and custom-order availability may vary. Please contact CRAFTIFY before ordering to confirm these details.</p>
+<div class="actions">
+<a class="button" href="contact.html">Enquire / Order</a>
+<a class="button secondary" href="p.html">Continue Shopping</a>
+</div>
+<a class="back" href="p.html">← Back to all products</a>
+</div>
+</section>
+
+<section class="product-detail" id="maroonsweater">
+<div>
+<img src="ms.jpg" alt="Maroon Sweater">
+</div>
+<div>
+<span class="tag">Embroidery Collection</span>
+<h2 class="product-name">Maroon Sweater</h2>
+<p class="price">Rs. 4,000</p>
+<p class="description">A maroon sweater featuring decorative embroidery.</p>
+<div class="info-grid">
+<div class="info"><strong>Product type</strong>Embroidery Collection</div>
+<div class="info"><strong>Price</strong>Rs. 4,000</div>
+<div class="info"><strong>Material</strong>Please confirm with the seller</div>
+<div class="info"><strong>Size / dimensions</strong>Please confirm with the seller</div>
+<div class="info"><strong>Available colours</strong>Please confirm with the seller</div>
+<div class="info"><strong>Availability</strong>Please contact us to confirm</div>
+</div>
+<p class="note"><strong>Care and customisation:</strong> Care instructions, exact measurements, colour options and custom-order availability may vary. Please contact CRAFTIFY before ordering to confirm these details.</p>
+<div class="actions">
+<a class="button" href="contact.html">Enquire / Order</a>
+<a class="button secondary" href="p.html">Continue Shopping</a>
+</div>
+<a class="back" href="p.html">← Back to all products</a>
+</div>
+</section>
+
+</main>
+<footer class="footer">
+<p>CRAFTIFY. | Handmade with Love.</p>
+<p>© 2026 CRAFTIFY. All Rights Reserved.</p>
+</footer>
+</body>
+</html>

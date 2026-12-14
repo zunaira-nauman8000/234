@@ -1,0 +1,252 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Details | CRAFTIFY</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fffaf6;
+    color: #392d30;
+}
+
+/* Header */
+header {
+    background-color: white;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+.logo {
+    color: #84334f;
+    font-family: Georgia, serif;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+nav a {
+    text-decoration: none;
+    color: #392d30;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #b45d7c;
+}
+
+/* Heading */
+.page-heading {
+    background-color: #fbe9ed;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.page-heading h1 {
+    color: #84334f;
+    font-family: Georgia, serif;
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+/* Product Details */
+.product-details {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 20px;
+    display: flex;
+    gap: 60px;
+    align-items: center;
+}
+
+.product-image {
+    flex: 1;
+}
+
+.product-image img {
+    width: 100%;
+    max-height: 480px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.product-info {
+    flex: 1;
+}
+
+.product-info h2 {
+    font-family: Georgia, serif;
+    color: #84334f;
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.price {
+    color: #963c5e;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.description {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.product-info label {
+    display: block;
+    font-weight: bold;
+    margin: 18px 0 8px;
+}
+
+.product-info select,
+.product-info input {
+    padding: 12px;
+    width: 100%;
+    border: 1px solid #d9a8b8;
+    border-radius: 8px;
+    background: white;
+    font-size: 16px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #963c5e;
+    color: white;
+    text-decoration: none;
+    padding: 16px 30px;
+    border-radius: 30px;
+    margin-top: 25px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.btn:hover {
+    background-color: #b75d7d;
+}
+
+.back-link {
+    display: block;
+    color: #84334f;
+    margin-top: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background-color: #903b5a;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    line-height: 1.8;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 7px;
+        display: inline-block;
+    }
+
+    .product-details {
+        flex-direction: column;
+        margin: 25px auto;
+        gap: 30px;
+    }
+
+    .product-info h2 {
+        font-size: 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">CRAFTIFY.</div>
+      <nav>
+          <a href="index.html#home">Home</a>
+          <a href="index.html#categories">Categories</a>
+            <a href="p.html">Shop</a>
+           <a href="about.html">About Us</a>
+           <a href="contact.html">Contact Us</a>
+        </nav>
+
+
+
+   </header>
+
+<section class="page-heading">
+    <h1>Product Details</h1>
+    <p>Discover the beauty of handmade creations.</p>
+</section>
+
+<section class="product-details">
+
+    <div class="product-image">
+        <img src="crochetbag.jpg" alt="Crochet Star Bag">
+    </div>
+
+    <div class="product-info">
+
+        <h2>Crochet Star Bag</h2>
+
+        <div class="price">Rs. 1,100</div>
+
+        <p class="description">
+            This beautiful Crochet Star Bag is carefully
+            handmade with love and creativity. Its unique
+            design makes it perfect for everyday use and
+            special occasions. Each piece is crafted with
+            attention to detail.
+        </p>
+
+        <label for="color">Select Color:</label>
+        <select id="color">
+            <option>Pink</option>
+            <option>White</option>
+            <option>Brown</option>
+            <option>Black</option>
+        </select>
+
+        <label for="quantity">Quantity:</label>
+        <input type="number" id="quantity"
+               value="1" min="1">
+
+        <a href="cart.html.html" class="btn">ADD TO CART</a>
+
+        <a href="p.html" class="back-link">
+            ← Back to Shopping
+        </a>
+
+    </div>
+
+</section>
+
+<footer>s
+    <p>CRAFTIFY. | Handmade with Love.</p>
+    <p>© 2026 CRAFTIFY. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

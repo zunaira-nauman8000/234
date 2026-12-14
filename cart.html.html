@@ -1,0 +1,245 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shopping Cart | CRAFTIFY</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fffaf6;
+    color: #392d30;
+}
+
+header {
+    background-color: white;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 35px;
+    font-weight: bold;
+    color: #84334f;
+}
+
+nav a {
+    text-decoration: none;
+    color: #392d30;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #b45d7c;
+}
+
+.heading {
+    background-color: #fbe9ed;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.heading h1 {
+    font-family: Georgia, serif;
+    font-size: 45px;
+    color: #84334f;
+    margin-bottom: 12px;
+}
+
+.cart-container {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    margin-bottom: 25px;
+}
+
+.cart-item img {
+    width: 170px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.item-info {
+    flex: 1;
+}
+
+.item-info h2 {
+    color: #84334f;
+    font-family: Georgia, serif;
+    margin-bottom: 15px;
+}
+
+.item-info p {
+    margin: 10px 0;
+    font-size: 17px;
+}
+
+.price {
+    color: #963c5e;
+    font-weight: bold;
+}
+
+.summary {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    text-align: right;
+}
+
+.summary h2 {
+    color: #84334f;
+    margin-bottom: 20px;
+}
+
+.summary p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #963c5e;
+    color: white;
+    text-decoration: none;
+    padding: 15px 35px;
+    border-radius: 30px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.btn:hover {
+    background-color: #b75d7d;
+}
+
+.continue {
+    display: inline-block;
+    color: #84334f;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+footer {
+    background-color: #903b5a;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    line-height: 1.8;
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 7px;
+    }
+
+    .cart-item {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cart-item img {
+        width: 100%;
+        height: 220px;
+    }
+
+    .heading h1 {
+        font-size: 35px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">CRAFTIFY.</div>
+  <nav>
+          <a href="index.html#home">Home</a>
+          <a href="index.html#categories">Categories</a>
+            <a href="p.html">Shop</a>
+           <a href="about.html">About Us</a>
+           <a href="contact.html">Contact Us</a>
+        </nav>
+
+
+
+
+  </header>
+
+<section class="heading">
+    <h1>My Shopping Cart</h1>
+    <p>Your handmade favourites are waiting for you!</p>
+</section>
+
+<div class="cart-container">
+
+    <div class="cart-item">
+
+        <img src="crochetbag.jpg" alt="Crochet Star Bag">
+
+        <div class="item-info">
+            <h2>Crochet Star Bag</h2>
+            <p>Category: Crochet</p>
+            <p>Quantity: 1</p>
+            <p class="price">Price: Rs. 1,100</p>
+        </div>
+
+    </div>
+
+    <div class="summary">
+
+        <h2>Order Summary</h2>
+
+        <p>Subtotal: Rs. 1,100</p>
+        <p>Delivery: Rs. 150</p>
+
+        <hr>
+
+        <h2>Total: Rs. 1,250</h2>
+
+       <a href="contact.html" class="btn">PROCEED TO CHECKOUT</a>
+        <br>        <a href="p.html" class="continue">
+            ← Continue Shopping
+        </a>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>CRAFTIFY. | Handmade with Love.</p>
+    <p>© 2026 CRAFTIFY. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
